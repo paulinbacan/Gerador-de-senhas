@@ -1,0 +1,169 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Segurança Digital | Senhas Seguras</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>🔐 Segurança Digital</h1>
+        <p>Utilizando Matemática para programar senhas seguras</p>
+        <nav>
+            <a href="#inicio">Início</a>
+            <a href="#matematica">Matemática</a>
+            <a href="#gerador">Gerador</a>
+            <a href="#dicas">Dicas</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="inicio" class="hero">
+            <h2>Proteja sua vida digital!</h2>
+            <p>
+                Você sabia que a Matemática pode ajudar a criar
+                senhas muito mais difíceis de descobrir?
+            </p>
+            <a href="#gerador" class="botao">Criar senha segura</a>
+        </section>
+
+        <section id="matematica" class="secao">
+            <h2>📚 A Matemática por trás das senhas</h2>
+
+            <p>
+                A Matemática é importante na segurança digital,
+                pois permite calcular quantas combinações diferentes
+                podem existir em uma senha.
+            </p>
+
+            <div class="card">
+                <h3>O cálculo das possibilidades</h3>
+                <p>
+                    Podemos utilizar a fórmula:
+                </p>
+
+                <div class="formula">
+                    P = A<sup>N</sup>
+                </div>
+
+                <p>
+                    P = quantidade de possibilidades<br>
+                    A = quantidade de caracteres disponíveis<br>
+                    N = número de caracteres da senha
+                </p>
+
+                <p>
+                    Exemplo: utilizando 26 letras minúsculas
+                    em uma senha de 4 caracteres:
+                </p>
+
+                <div class="formula">
+                    26⁴ = 456.976 possibilidades
+                </div>
+            </div>
+
+            <div class="card">
+                <h3>Por que senhas maiores são melhores?</h3>
+                <p>
+                    Quanto maior o número de caracteres e maior
+                    a variedade de símbolos, mais combinações
+                    podem ser formadas.
+                </p>
+            </div>
+        </section>
+
+        <section id="gerador" class="secao">
+            <h2>🔑 Gerador de senhas seguras</h2>
+
+            <p>
+                Escolha o tamanho e os tipos de caracteres
+                para criar sua senha.
+            </p>
+
+            <div class="card gerador">
+                <label for="tamanho">Tamanho da senha:</label>
+
+                <input
+                    type="number"
+                    id="tamanho"
+                    min="8"
+                    max="64"
+                    value="16"
+                >
+
+                <label>
+                    <input type="checkbox" id="maiusculas" checked>
+                    Letras maiúsculas
+                </label>
+
+                <label>
+                    <input type="checkbox" id="minusculas" checked>
+                    Letras minúsculas
+                </label>
+
+                <label>
+                    <input type="checkbox" id="numeros" checked>
+                    Números
+                </label>
+
+                <label>
+                    <input type="checkbox" id="simbolos" checked>
+                    Símbolos
+                </label>
+
+                <button id="gerar">Gerar senha</button>
+
+                <div class="resultado">
+                    <input
+                        type="text"
+                        id="senha"
+                        placeholder="Sua senha aparecerá aqui"
+                        readonly
+                    >
+
+                    <button id="copiar">Copiar</button>
+                </div>
+
+                <p id="mensagem" aria-live="polite"></p>
+                <p id="forca"></p>
+            </div>
+        </section>
+
+        <section id="dicas" class="secao">
+            <h2>🛡️ Dicas para proteger suas contas</h2>
+
+            <div class="card">
+                <ul>
+                    <li>Utilize senhas longas.</li>
+                    <li>Não utilize datas de nascimento.</li>
+                    <li>Evite repetir senhas em diferentes sites.</li>
+                    <li>Utilize letras, números e símbolos.</li>
+                    <li>Ative a autenticação de dois fatores.</li>
+                    <li>Não compartilhe suas senhas.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="secao conclusao">
+            <h2>Conclusão</h2>
+            <p>
+                A Matemática e a programação trabalham juntas
+                para melhorar a segurança digital. Por meio dos
+                cálculos de possibilidades e da criação de
+                algoritmos, conseguimos desenvolver senhas
+                mais resistentes a tentativas de descoberta.
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <p>Projeto Educacional - Segurança Digital</p>
+        <p>Matemática aplicada à programação | 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
