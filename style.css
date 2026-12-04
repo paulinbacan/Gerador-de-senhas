@@ -1,0 +1,190 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #08111f;
+    color: #ffffff;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #101e33;
+    padding: 25px;
+    text-align: center;
+    border-bottom: 2px solid #00d9ff;
+}
+
+header h1 {
+    color: #00d9ff;
+    margin-bottom: 8px;
+}
+
+nav {
+    margin-top: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #00d9ff;
+}
+
+.hero {
+    text-align: center;
+    padding: 90px 20px;
+    background: linear-gradient(135deg, #102b4c, #08111f);
+}
+
+.hero h2 {
+    font-size: 32px;
+    color: #00d9ff;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    margin-bottom: 30px;
+}
+
+.botao {
+    display: inline-block;
+    background-color: #00d9ff;
+    color: #08111f;
+    padding: 12px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.botao:hover {
+    background-color: #00ff99;
+}
+
+.secao {
+    padding: 55px 10%;
+}
+
+.secao h2 {
+    color: #00d9ff;
+    margin-bottom: 20px;
+}
+
+.card {
+    background-color: #14243a;
+    padding: 25px;
+    margin-top: 20px;
+    border-radius: 12px;
+    border: 1px solid #244365;
+}
+
+.card h3 {
+    color: #00ff99;
+    margin-bottom: 12px;
+}
+
+.formula {
+    background-color: #08111f;
+    color: #00ff99;
+    text-align: center;
+    font-size: 24px;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 8px;
+}
+
+.gerador label {
+    display: block;
+    margin: 12px 0;
+}
+
+#tamanho {
+    padding: 10px;
+    width: 100%;
+    margin: 10px 0;
+    border-radius: 6px;
+    border: none;
+}
+
+button {
+    background-color: #00d9ff;
+    color: #08111f;
+    border: none;
+    padding: 12px 20px;
+    margin-top: 15px;
+    border-radius: 7px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #00ff99;
+}
+
+.resultado {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+#senha {
+    flex: 1;
+    min-width: 0;
+    padding: 12px;
+    border-radius: 6px;
+    border: 1px solid #00d9ff;
+    background-color: #08111f;
+    color: #00ff99;
+}
+
+#mensagem, #forca {
+    margin-top: 12px;
+    color: #00ff99;
+}
+
+li {
+    margin: 10px 0 10px 20px;
+}
+
+footer {
+    background-color: #101e33;
+    text-align: center;
+    padding: 25px;
+    border-top: 2px solid #00d9ff;
+    color: #aabbd0;
+}
+
+@media (max-width: 600px) {
+    nav a {
+        display: inline-block;
+        margin: 6px;
+    }
+
+    .secao {
+        padding: 35px 6%;
+    }
+
+    .hero h2 {
+        font-size: 25px;
+    }
+
+    .resultado {
+        flex-wrap: wrap;
+    }
+
+    #senha {
+        width: 100%;
+    }
+}
